@@ -1,0 +1,11 @@
+# the Kaggle data is large and is not redistributed here
+data/*
+!data/PUT_DATA_HERE.txt
+# outputs and environments
+work/
+results/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.duckdb

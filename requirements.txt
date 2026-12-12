@@ -1,0 +1,9 @@
+duckdb
+pandas
+numpy
+pyarrow
+scikit-learn
+xgboost
+shap
+matplotlib
+anthropic        # only needed for: python run_all.py --claude
